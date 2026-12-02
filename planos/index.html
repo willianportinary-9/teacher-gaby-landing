@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" sizes="96x96" href="/imagens/favicon-teacher-gaby.png">
+    <title>Planos | Teacher Gaby Idiomas &amp; Inspiração</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="bg-gelo text-marinho">
+    <a href="#conteudo" class="atalho-conteudo">Ir para o conteúdo</a>
+    <header class="cabecalho">
+      <div class="largura-site cabecalho-interno">
+        <a href="/" class="marca" aria-label="Teacher Gaby — Início">
+          Teacher <span>Gaby</span>
+        </a>
+        <button type="button" class="botao-menu md:hidden" aria-controls="menu-principal" aria-expanded="false">
+          <span class="icone-menu" aria-hidden="true"></span>
+          Menu
+        </button>
+        <nav id="menu-principal" aria-label="Menu principal" class="navegacao hidden w-full md:block md:w-auto">
+          <ul class="flex flex-col gap-1 md:flex-row md:items-center md:gap-3 lg:gap-5">
+            <li><a href="/">Início</a></li>
+            <li><a href="/#sobre">Sobre</a></li>
+            <li><a href="/#videos">Vídeos</a></li>
+            <li><a href="/planos/" aria-current="page">Planos</a></li>
+            <li><a href="/#redes">Redes</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section aria-labelledby="titulo-planos" class="abertura">
+        <div class="largura-site py-10 sm:py-14">
+          <h1 id="titulo-planos" class="text-balance">Planos de aulas</h1>
+          <p>Encontre o formato de estudo que combina com sua rotina.</p>
+        </div>
+      </section>
+
+      <div class="largura-site space-y-14 py-10 sm:space-y-18 sm:py-14">
+        <section aria-label="Opções de planos" class="grid gap-4 md:grid-cols-3 md:gap-5">
+          <article data-plano="avulsas" class="flex min-h-64 flex-col rounded-2xl border p-6 shadow-sm lg:p-7 border-slate-200 bg-white">
+            <h2 data-plano-nome class="text-2xl leading-tight font-bold tracking-tight">Aulas avulsas</h2>
+            <p data-plano-descricao class="mt-3 mb-6 leading-relaxed text-slate-600">Para estudar um tema específico, praticar ou tirar dúvidas pontuais.</p>
+            <div class="mt-auto border-t pt-5 border-slate-200">
+              <p data-plano-valor class="text-xl font-extrabold tracking-tight">Valor a definir</p>
+              <a data-plano-contato hidden target="_blank" rel="noopener noreferrer" class="mt-4 w-full items-center justify-center gap-2 [&:not([hidden])]:inline-flex rounded-full bg-vermelho px-4 py-3 text-center text-sm font-bold text-white hover:bg-[#b90a2f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vermelho">
+                <img src="/imagens/whatsapp.png" width="20" height="20" alt="" loading="lazy" class="size-5 shrink-0 object-contain">
+                Conversar sobre este plano
+              </a>
+            </div>
+          </article>
+          <article data-plano="mensal" class="flex min-h-64 flex-col rounded-2xl border p-6 shadow-sm lg:p-7 border-marinho bg-marinho text-white">
+            <h2 data-plano-nome class="text-2xl leading-tight font-bold tracking-tight">Plano mensal</h2>
+            <p data-plano-descricao class="mt-3 mb-6 leading-relaxed text-slate-300">Para quem prefere uma rotina de estudos e quer avançar de forma consistente.</p>
+            <div class="mt-auto border-t pt-5 border-white/20">
+              <p data-plano-valor class="text-xl font-extrabold tracking-tight">Valor a definir</p>
+              <a data-plano-contato hidden target="_blank" rel="noopener noreferrer" class="mt-4 w-full items-center justify-center gap-2 [&:not([hidden])]:inline-flex rounded-full bg-vermelho px-4 py-3 text-center text-sm font-bold text-white hover:bg-[#b90a2f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vermelho">
+                <img src="/imagens/whatsapp.png" width="20" height="20" alt="" loading="lazy" class="size-5 shrink-0 object-contain">
+                Conversar sobre este plano
+              </a>
+            </div>
+          </article>
+          <article data-plano="intensivo" class="flex min-h-64 flex-col rounded-2xl border p-6 shadow-sm lg:p-7 border-slate-200 bg-white">
+            <h2 data-plano-nome class="text-2xl leading-tight font-bold tracking-tight">Plano intensivo</h2>
+            <p data-plano-descricao class="mt-3 mb-6 leading-relaxed text-slate-600">Para quem quer concentrar os estudos e se dedicar mais a um objetivo.</p>
+            <div class="mt-auto border-t pt-5 border-slate-200">
+              <p data-plano-valor class="text-xl font-extrabold tracking-tight">Valor a definir</p>
+              <a data-plano-contato hidden target="_blank" rel="noopener noreferrer" class="mt-4 w-full items-center justify-center gap-2 [&:not([hidden])]:inline-flex rounded-full bg-vermelho px-4 py-3 text-center text-sm font-bold text-white hover:bg-[#b90a2f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vermelho">
+                <img src="/imagens/whatsapp.png" width="20" height="20" alt="" loading="lazy" class="size-5 shrink-0 object-contain">
+                Conversar sobre este plano
+              </a>
+            </div>
+          </article>
+        </section>
+
+        <section aria-labelledby="titulo-perguntas" class="mx-auto max-w-3xl">
+          <h2 id="titulo-perguntas" class="mb-5 text-2xl font-extrabold tracking-tight sm:text-3xl">
+            Perguntas <span class="text-vermelho">frequentes</span>
+          </h2>
+          <div class="space-y-2">
+          <details data-pergunta="nivel" name="perguntas-planos" class="group rounded-xl border border-slate-200 bg-white open:border-slate-300">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-xl px-5 py-4 font-semibold hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermelho [&amp;::-webkit-details-marker]:hidden">
+              Posso começar do zero?
+              <span aria-hidden="true" class="size-2 shrink-0 rotate-45 border-r-2 border-b-2 border-vermelho group-open:-rotate-135"></span>
+            </summary>
+            <p data-resposta class="px-5 pb-4 leading-relaxed text-slate-600">Resposta em breve.</p>
+          </details>
+          <details data-pergunta="horarios" name="perguntas-planos" class="group rounded-xl border border-slate-200 bg-white open:border-slate-300">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-xl px-5 py-4 font-semibold hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermelho [&amp;::-webkit-details-marker]:hidden">
+              Como são definidos os horários?
+              <span aria-hidden="true" class="size-2 shrink-0 rotate-45 border-r-2 border-b-2 border-vermelho group-open:-rotate-135"></span>
+            </summary>
+            <p data-resposta class="px-5 pb-4 leading-relaxed text-slate-600">Resposta em breve.</p>
+          </details>
+          <details data-pergunta="reposicao" name="perguntas-planos" class="group rounded-xl border border-slate-200 bg-white open:border-slate-300">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-xl px-5 py-4 font-semibold hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermelho [&amp;::-webkit-details-marker]:hidden">
+              Como funciona a reposição de aulas?
+              <span aria-hidden="true" class="size-2 shrink-0 rotate-45 border-r-2 border-b-2 border-vermelho group-open:-rotate-135"></span>
+            </summary>
+            <p data-resposta class="px-5 pb-4 leading-relaxed text-slate-600">Resposta em breve.</p>
+          </details>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="bg-marinho text-white">
+      <div class="largura-site flex flex-col gap-5 py-7 sm:flex-row sm:items-center sm:justify-between">
+        <a href="/" class="marca self-start" aria-label="Teacher Gaby — Início">Teacher <span>Gaby</span></a>
+        <nav aria-label="Rodapé">
+          <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-300">
+            <li><a href="/" class="hover:text-white hover:underline">Início</a></li>
+            <li><a href="/planos/" class="hover:text-white hover:underline" aria-current="page">Planos</a></li>
+            <li><a href="/#redes" class="hover:text-white hover:underline">Redes</a></li>
+            <li><a href="/#contato" class="hover:text-white hover:underline">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

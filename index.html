@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" sizes="96x96" href="/imagens/favicon-teacher-gaby.png">
+    <title>Teacher Gaby Idiomas &amp; Inspiração</title>
+    <meta name="description" content="Conheça a Teacher Gaby, encontre conteúdos para estudar idiomas e confira os formatos de aula.">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="pagina-inicio text-marinho">
+    <a href="#conteudo" class="atalho-conteudo">Ir para o conteúdo</a>
+    <header class="cabecalho">
+      <div class="largura-site cabecalho-interno">
+        <a href="/" class="marca" aria-label="Teacher Gaby — Início">
+          Teacher <span>Gaby</span>
+        </a>
+        <button type="button" class="botao-menu md:hidden" aria-controls="menu-principal" aria-expanded="false">
+          <span class="icone-menu" aria-hidden="true"></span>
+          Menu
+        </button>
+        <nav id="menu-principal" aria-label="Menu principal" class="navegacao hidden w-full md:block md:w-auto">
+          <ul class="flex flex-col gap-1 md:flex-row md:items-center md:gap-3 lg:gap-5">
+            <li><a href="/" aria-current="page">Início</a></li>
+            <li><a href="/#sobre">Sobre</a></li>
+            <li><a href="/#videos">Vídeos</a></li>
+            <li><a href="/planos/">Planos</a></li>
+            <li><a href="/#redes">Redes</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="abertura" aria-labelledby="titulo-principal">
+        <div class="largura-site abertura-interna">
+          <div class="abertura-texto">
+            <h1 id="titulo-principal">
+              Teacher Gaby
+              <span>Idiomas &amp; Inspiração</span>
+            </h1>
+            <p>Aprenda idiomas no seu ritmo e leve o que aprende para a vida real.</p>
+            <div class="abertura-acoes">
+              <a href="#videos" class="botao-abertura botao-destaque">
+                <span class="icone-play" aria-hidden="true"></span>
+                Assistir aos vídeos
+              </a>
+              <a href="#sobre" class="botao-abertura botao-contorno">Conheça a Gaby</a>
+            </div>
+          </div>
+          <img class="abertura-imagem" src="/imagens/retrato-teacher-gaby.jpg" alt="Teacher Gaby em uma biblioteca" width="1080" height="960" fetchpriority="high">
+        </div>
+      </section>
+
+      <section id="sobre" class="secao-inicio" aria-labelledby="titulo-sobre">
+        <div class="largura-site grid items-start gap-4 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-16">
+          <h2 id="titulo-sobre" class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl">
+            Sobre a <span class="text-vermelho">Teacher Gaby</span>
+          </h2>
+          <p class="max-w-prose text-base leading-relaxed text-slate-700 sm:text-lg">
+            Sou a Teacher Gaby, professora de idiomas. Aqui compartilho conteúdos para você estudar no seu ritmo e usar o que aprende em situações do dia a dia.
+          </p>
+        </div>
+      </section>
+
+      <section id="aulas" class="secao-inicio" aria-labelledby="titulo-aulas">
+        <div class="largura-site">
+          <h2 id="titulo-aulas" class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl">
+            Como funcionam <span class="text-vermelho">as aulas</span>
+          </h2>
+          <ul class="mt-7 grid gap-4 md:grid-cols-3">
+            <li class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+              <h3 class="text-xl font-bold">Idiomas</h3>
+              <p class="mt-2 leading-relaxed text-slate-700">Consulte os idiomas disponíveis e conte qual você quer aprender ou praticar.</p>
+            </li>
+            <li class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+              <h3 class="text-xl font-bold">Níveis</h3>
+              <p class="mt-2 leading-relaxed text-slate-700">Se já estudou o idioma, conte o que você consegue fazer hoje e o que quer desenvolver.</p>
+            </li>
+            <li class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+              <h3 class="text-xl font-bold">Primeiro contato</h3>
+              <p class="mt-2 leading-relaxed text-slate-700">Veja os formatos de aula e tire suas dúvidas antes de escolher.</p>
+              <a href="/planos/" class="mt-3 inline-block min-h-11 py-2.5 font-bold text-vermelho underline decoration-1 underline-offset-4 hover:decoration-2">Ver planos de aulas</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="videos" class="secao-inicio" aria-labelledby="titulo-videos">
+        <div class="largura-site">
+          <h2 id="titulo-videos" class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl">
+            Aprenda com os <span class="text-vermelho">vídeos</span>
+          </h2>
+          <p class="mt-3 max-w-prose leading-relaxed text-slate-700">Dicas e conteúdos para praticar idiomas e levar o estudo para o dia a dia.</p>
+
+          <div class="mt-7 grid items-start gap-6 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-8">
+            <figure class="min-w-0">
+              <div data-video-player class="relative aspect-video min-h-[200px] w-full overflow-hidden rounded-xl bg-marinho">
+                <img src="/imagens/estudo-abertura.jpg" alt="" width="900" height="800" loading="lazy" class="absolute inset-0 h-full w-full object-cover">
+                <div class="absolute inset-x-0 bottom-0 bg-marinho/95 px-4 py-4 text-center font-semibold text-white">
+                  Vídeo de boas-vindas em breve
+                </div>
+              </div>
+              <figcaption data-video-titulo hidden class="mt-3 font-semibold">Vídeo de boas-vindas</figcaption>
+              <a data-video-origem hidden target="_blank" rel="noopener noreferrer" class="mt-2 text-sm font-semibold text-vermelho underline underline-offset-4">Assistir no YouTube</a>
+            </figure>
+
+            <div class="min-w-0 space-y-5">
+              <ul data-video-list hidden class="space-y-3" aria-label="Vídeos disponíveis"></ul>
+              <div class="rounded-xl border border-slate-200 bg-gelo p-5">
+                <h3 class="text-lg font-bold">Canal no YouTube</h3>
+                <p class="mt-1 text-slate-700">Acompanhe os próximos conteúdos da Teacher Gaby.</p>
+                <a data-link="youtube" hidden target="_blank" rel="noopener noreferrer" class="mt-3 w-fit rounded-full [&:not([hidden])]:inline-flex bg-vermelho px-4 py-3 text-center text-sm font-bold text-white hover:bg-[#b90a2f]">Visitar canal no YouTube</a>
+                <p data-link-pendente="youtube" class="mt-3 text-sm font-semibold text-slate-600">Link do canal em breve.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="redes" class="secao-inicio" aria-labelledby="titulo-redes">
+        <div class="largura-site">
+          <h2 id="titulo-redes" class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl">
+            Redes e <span class="text-vermelho">contato</span>
+          </h2>
+          <div class="mt-7 grid gap-4 md:grid-cols-3">
+            <div class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+              <div class="flex min-h-11 items-center gap-3">
+                <a data-link="instagram" hidden target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram" class="group size-11 shrink-0 items-center justify-center rounded-lg [&:not([hidden])]:inline-flex focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vermelho">
+                  <img src="/imagens/iconeinstagram.png" width="36" height="36" alt="" loading="lazy" class="size-9 object-contain motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:scale-125">
+                </a>
+                <h3 class="text-xl font-bold">Instagram</h3>
+              </div>
+              <p class="mt-2 leading-relaxed text-slate-700">Acompanhe as postagens da Teacher Gaby.</p>
+              <p data-link-pendente="instagram" class="mt-3 text-sm font-semibold text-slate-600">Link do Instagram em breve.</p>
+            </div>
+            <div id="contato" class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+              <div class="flex min-h-11 items-center gap-3">
+                <a data-link="whatsapp" hidden target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp" class="group size-11 shrink-0 items-center justify-center rounded-lg [&:not([hidden])]:inline-flex focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vermelho">
+                  <img src="/imagens/whatsapp.png" width="36" height="36" alt="" loading="lazy" class="size-9 object-contain motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:scale-125">
+                </a>
+                <h3 class="text-xl font-bold">WhatsApp</h3>
+              </div>
+              <p class="mt-2 leading-relaxed text-slate-700">Converse sobre as aulas e tire suas dúvidas.</p>
+              <p data-link-pendente="whatsapp" class="mt-3 text-sm font-semibold text-slate-600">Contato pelo WhatsApp em breve.</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+              <div class="flex min-h-11 items-center gap-3">
+                <a data-link="maisLinks" hidden target="_blank" rel="noopener noreferrer" aria-label="Ver mais links" class="group size-11 shrink-0 items-center justify-center rounded-lg [&:not([hidden])]:inline-flex focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vermelho">
+                  <img src="/imagens/link.png" width="36" height="36" alt="" loading="lazy" class="size-9 object-contain motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:scale-125">
+                </a>
+                <h3 class="text-xl font-bold">Mais links</h3>
+              </div>
+              <p class="mt-2 leading-relaxed text-slate-700">Veja outros links e conteúdos da Teacher Gaby.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-marinho text-white">
+      <div class="largura-site flex flex-col gap-5 py-7 sm:flex-row sm:items-center sm:justify-between">
+        <a href="/" class="marca self-start" aria-label="Teacher Gaby — Início">Teacher <span>Gaby</span></a>
+        <nav aria-label="Rodapé">
+          <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-300">
+            <li><a href="/" class="hover:text-white hover:underline">Início</a></li>
+            <li><a href="/planos/" class="hover:text-white hover:underline">Planos</a></li>
+            <li><a href="/#redes" class="hover:text-white hover:underline">Redes</a></li>
+            <li><a href="/#contato" class="hover:text-white hover:underline">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
